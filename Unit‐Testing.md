@@ -1,4 +1,4 @@
-# Testing Strategy**Not Complete, would be real cool to put specific examples
+# Testing Strategy**Not Complete, would be cool to put specific examples
 
 ## Testing Levels
 
@@ -9,11 +9,11 @@
 
 ### Integration Testing
 - Database testing with TestContainers
-- API testing with [insert test here]
+- API testing with REST Assured Version 5.5.0 or maybe Postman
 
 ### End-to-End Testing
-- UI testing with [insert test here]
-- API testing with [insert test here]
+- UI testing with Cypress
+- API testing with Cypress
 
 ## Test Categories
 
