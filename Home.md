@@ -3,7 +3,7 @@
 Welcome to the PCard Visualization Tool wiki! This wiki contains comprehensive documentation about the project's architecture, development guidelines, and usage instructions.
 
 ## Quick Links
-- [Phase 2 Documentation](./Phase 2 Documentation)
+- [Phase 2 Documentation](./Phase-2-Documentation)
 - [Architecture Overview](./Architecture)
 - [Database Schema](./Database-Schema)
 - [Testing Strategy](./Testing-Strategy)
