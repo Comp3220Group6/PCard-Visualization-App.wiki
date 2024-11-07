@@ -4,7 +4,7 @@
 
 ### Unit Testing
 - Test coverage requirement: 80%
-- Framework: JUnit 5
+- Framework: JUnit 4
 - Mocking: Mockito
 
 ### Integration Testing
