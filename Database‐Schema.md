@@ -1,4 +1,4 @@
-# Database Schema
+# Database Schema (NOT FINISHED!)
 
 ## Entity Relationship Diagram
 Do we have an entity relationship diagram to put here? (yikes)
