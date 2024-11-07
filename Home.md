@@ -7,6 +7,7 @@ Welcome to the PCard Visualization Tool wiki! This wiki contains comprehensive d
 - [Architecture Overview](./Architecture)
 - [Database Schema](./Database-Schema)
 - [Testing Strategy](./Testing-Strategy)
+- [Bug Testing](./Bug-Testing)
 - [Next Iteration](./Next-Iteration)
 
 ## Project Overview
