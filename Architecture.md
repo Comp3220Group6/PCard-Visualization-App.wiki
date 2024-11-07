@@ -1,7 +1,7 @@
 # System Architecture
 
-## High-Level Architecture
-!Put UML here!!
+## UML Diagrams
+!Put UMLs here with description for each!!
 
 ### Component Overview
 1. **Frontend Layer**
@@ -37,9 +37,6 @@
    - Tax rule validation
    - Spending limit verification
    - Category compliance
-
-### System Interactions
-!put UML sequence diagram here!
 
 ## Technical Stack
 - Backend: Java and
