@@ -3,6 +3,8 @@
 ## UML Diagrams
 !Put UMLs here with description for each!!
 
+## Description of High-Level Architecture
+
 ### Component Overview
 1. **Frontend Layer**
    - Dashboard Components
