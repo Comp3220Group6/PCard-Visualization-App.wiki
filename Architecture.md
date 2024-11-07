@@ -1,0 +1,49 @@
+# System Architecture
+
+## High-Level Architecture
+!Put UML here!!
+
+### Component Overview
+1. **Frontend Layer**
+   - Dashboard Components
+   - Visualization Components
+   - Report Generation Interface
+
+2. **Backend Layer**
+   - Data Processing Service
+   - Compliance Checking Service
+   - Report Generation Service
+   - Authentication Service
+
+3. **Data Layer**
+   - MySQL Database
+   - Caching System
+   - File Storage
+
+## Key Components
+
+### Data Processing Pipeline
+1. Data Import
+   - Excel file processing
+   - Data validation
+   - Error handling
+
+2. Data Processing
+   - Transaction normalization
+   - Category mapping
+   - Department validation
+
+3. Compliance Checking
+   - Tax rule validation
+   - Spending limit verification
+   - Category compliance
+
+### System Interactions
+!put UML sequence diagram here!
+
+## Technical Stack
+- Backend: Java and
+- Database: MySQL
+- Testing: TBD
+- Build: Maven
+- CI/CD: GitHub Actions
