@@ -7,7 +7,7 @@ Welcome to the PCard Visualization Tool wiki! This wiki contains comprehensive d
 - [Architecture Overview](./Architecture)
 - [Database Schema](./Database-Schema)
 - [Testing Strategy](./Testing-Strategy)
-- [Next Interation](./Next-Interation)
+- [Next Interation](./Next-Interation-Plan)
 
 ## Project Overview
 The PCard Visualization Tool is designed to provide transparency and accountability for the City of Toronto's PCard transactions from 2011-2021. This tool enables:
