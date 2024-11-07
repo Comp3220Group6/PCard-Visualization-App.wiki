@@ -4,7 +4,7 @@ Welcome to the PCard Visualization Tool wiki! This wiki contains comprehensive d
 
 ## Quick Links
 - [Phase 2 Documentation](./Phase-2-Documentation)
-- [Architecture Overview](./Architecture)
+- [UML and Architecture](./UML-and-Architecture)
 - [Database Schema](./Database-Schema)
 - [Testing Strategy](./Testing-Strategy)
 - [Bug Testing](./Bug-Testing)
